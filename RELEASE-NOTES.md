@@ -1,10 +1,6 @@
-# SupLim_PS_V_0.99
+Stable 0.99.6 — Project-S Team
 
-User-verified MAIN build, 2026-11-25.
+Restored stereo portal rendering and reduced VR frame time by skipping duplicate desktop scene geometry. The monitor displays the rendered left eye. Includes installation instructions in English and Russian. Extract the player ZIP beside SuperliminalSteam.exe, start SteamVR and press F11.
 
-- Fixed disappearing walls by synchronizing eye-camera occlusion culling with the game camera.
-- Retained live far-clip synchronization.
-- Excluded the separate RadiusUpdateDebug plugin.
-- Included English and Russian installation instructions in README.txt.
+Основная версия 0.99.6. Восстановлены стереопорталы и сокращена нагрузка повторного рендера камеры монитора. Распакуйте игровой ZIP рядом с SuperliminalSteam.exe, запустите SteamVR и нажмите F11. Инструкция на русском и английском внутри архива.
 
-Download and install **SupLim_PS_V_0.99.zip**. See the README for setup and controls.
